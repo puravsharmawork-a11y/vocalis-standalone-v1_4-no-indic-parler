@@ -1,0 +1,4 @@
+# Natural voices (Kokoro). Big download: PyTorch alone is ~200 MB-2 GB depending on your system.
+kokoro>=0.9.4
+misaki[en]>=0.9.4
+huggingface_hub

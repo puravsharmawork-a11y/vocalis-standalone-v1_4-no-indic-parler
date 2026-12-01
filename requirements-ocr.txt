@@ -1,0 +1,3 @@
+# OCR for scanned PDFs and images. Also install the free Tesseract program (see README, section OCR).
+pytesseract>=0.3.10
+pypdfium2>=4.30

@@ -1,0 +1,79 @@
+# ONE workflow that builds Vocalis for Windows AND Mac (no Python needed on the user's computer):
+#   Windows       -> Vocalis-Setup.exe (installer) + portable zip
+#   Mac (Apple Silicon, M1/M2/M3...) -> Vocalis-arm64.dmg
+#   Mac (Intel)   -> Vocalis-x86_64.dmg
+# Run it from the Actions tab: build-apps -> Run workflow. Each system uploads its own download ("Artifacts") at the end.
+# with_voices ticked = natural voices (Kokoro + PyTorch + model) bundled: big (a few GB) but sounds natural.
+# STATUS: Windows had a FLAC/OGG crash on the first run; the selftest now exports MP3, WAV, FLAC and OGG so the build catches that.
+# Mac Intel: PyTorch publishes no Intel-Mac wheels for current versions, so natural voices are skipped there (see matrix "voices").
+# One system failing does not stop the others.
+name: build-apps
+on:
+  workflow_dispatch:
+    inputs:
+      with_voices:
+        description: "Bundle the natural voices (Kokoro + PyTorch)? Several GB and slow. Tick only for a release build."
+        type: boolean
+        default: false
+      portable:
+        description: "Also make the portable zip? (Same files as the installer, so it doubles the upload.)"
+        type: boolean
+        default: false
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, name: Windows, voices: true }
+          - { os: macos-latest, name: Mac-AppleSilicon, voices: true }
+          - { os: macos-15-intel, name: Mac-Intel, voices: false }   # no PyTorch wheels exist for Intel Macs
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt -r requirements-dev.txt pyinstaller pywebview
+      - name: Natural voices (Kokoro)
+        if: ${{ inputs.with_voices && matrix.voices }}
+        run: |
+          pip install -r requirements-voices.txt
+          pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          python -m vocalis download-models
+      - name: Tests (shown in the log; they do not stop the build)
+        continue-on-error: true
+        run: python -m pytest -v -p no:cacheprovider
+      - name: Test build (with a console, so the self-test can print)
+        run: python build_exe.py --console
+      - name: Self-test the built app (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: dist/Vocalis/Vocalis.exe selftest
+      - name: Self-test the built app (Mac)
+        if: runner.os == 'macOS'
+        run: dist/Vocalis/Vocalis selftest
+      - name: Final build (no black window); keeps PyInstaller's cache to save time
+        run: python build_exe.py --keep-cache
+      - name: Portable zip (unzip and run)
+        if: ${{ inputs.portable }}
+        run: python -c "import shutil; shutil.make_archive('Vocalis-${{ matrix.name }}-portable', 'zip', 'dist', 'Vocalis')"
+      - name: Windows installer (Vocalis-Setup.exe)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        run: |
+          choco install innosetup -y
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer\vocalis.iss
+      - name: Mac disk image (.dmg)
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: bash packaging/make_dmg.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Vocalis-${{ matrix.name }}
+          if-no-files-found: error
+          compression-level: 0        # installer/dmg/zip are already compressed; re-zipping only wastes time
+          retention-days: 7
+          path: |
+            Vocalis-${{ matrix.name }}-portable.zip
+            installer/Output/*.exe
+            dist/*.dmg

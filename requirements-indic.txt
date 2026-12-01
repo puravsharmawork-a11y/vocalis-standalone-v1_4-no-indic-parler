@@ -1,0 +1,10 @@
+# Better Indian-language voices and translation (optional, heavy). Needs a computer with a good NVIDIA GPU for comfortable speed.
+# svara-TTS (Apache-2.0): 19 Indian languages with emotion tags. Model about 3.3B parameters.
+torch
+transformers>=4.30
+snac
+# IndicTrans2 (MIT) translation, English <-> Indian languages. Model files are downloaded once with:
+#   python -m vocalis download-translation --indictrans
+# (the Indic-to-English model may ask you to accept its terms on huggingface.co first)
+IndicTransToolkit
+sentencepiece

@@ -1,0 +1,2 @@
+# Voice cloning + emotion intensity (Chatterbox, MIT). Big download, GPU strongly advised. Untested here.
+chatterbox-tts

@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocalis</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#dedcd3;--accent:#2563c9;--accent-ink:#fff;--ok:#1a7f45;--bad:#b3261e;--warn:#9a6700;--soft:#eef3fc}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--ink:#ecebe5;--mute:#9b9a92;--line:#34332e;--accent:#6ea0f0;--accent-ink:#0d1b33;--ok:#4cc27d;--bad:#ff7b72;--warn:#e3b341;--soft:#1d2636}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:18px 16px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+h1{margin:0;font-size:22px}h3{margin:0 0 8px;font-size:15px}
+.badge{font-size:12.5px;color:var(--ok);border:1px solid var(--ok);border-radius:99px;padding:3px 10px}
+.tabs{display:flex;gap:6px;margin:8px 0 12px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 13px;border-radius:8px;cursor:pointer;font:inherit}
+.tab[aria-selected=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:3px}
+select,textarea,input[type=text],input[type=number]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px}
+textarea{min-height:170px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--mute);cursor:pointer;margin-bottom:10px}
+.drop.over{border-color:var(--accent);background:var(--soft);color:var(--ink)}.drop b{color:var(--ink)}
+button.primary{background:var(--accent);color:var(--accent-ink);border:0;border-radius:9px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.5;cursor:default}
+button.ghost,button.small{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:7px 13px;font:inherit;cursor:pointer}
+button.small{padding:3px 10px;font-size:13px}
+.seg{display:flex;gap:6px}.seg button{flex:1}.seg button.on{background:var(--soft);border-color:var(--accent);color:var(--accent)}
+.vlist{max-height:230px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:6px}
+.voice{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+.voice:last-child{border-bottom:0}.voice.sel{background:var(--soft)}.voice .n{flex:1}.voice .note{color:var(--mute);font-size:12px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.bar>i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.mute{color:var(--mute);font-size:13px}.err{color:var(--bad);margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.s-PASS{color:var(--ok);font-weight:700}.s-FAIL{color:var(--bad);font-weight:700}.s-WARN,.s-INFO{color:var(--warn);font-weight:700}
+audio{width:100%;margin:6px 0}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hidden{display:none}details{margin-top:12px}summary{cursor:pointer;color:var(--ink);font-weight:600}
+.hint{background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:13.5px}.hint a{color:var(--accent);cursor:pointer;text-decoration:underline}
+.sl{display:flex;align-items:center;gap:8px}.sl input[type=range]{flex:1}.sl output{min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.chk{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:var(--ink)}
+.file{padding:6px 0;border-bottom:1px solid var(--line)}
+.logo{width:28px;height:28px;vertical-align:-6px;margin-right:6px;border-radius:7px}
+.pk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.pk-title{font-weight:600}.pk-badge{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;white-space:nowrap;color:var(--mute)}
+.pk-badge.ok{color:var(--ok);border-color:var(--ok)}.pk-badge.warn{color:var(--warn);border-color:var(--warn)}.pk-badge.bad{color:var(--bad);border-color:var(--bad)}
+.pk-meta{font-size:13px;color:var(--mute);margin-top:4px}.pk-meta b{color:var(--ink);font-weight:600}
+.pk-act{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.bar>i.ind{width:35%!important;animation:ind 1.1s ease-in-out infinite alternate}
+@keyframes ind{from{margin-left:0}to{margin-left:65%}}
+code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1><img class="logo" alt="" src="data:image/png;base64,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">Vocalis <span class="mute" id="ver"></span></h1>
+  <div class="actions"><span class="badge">Nothing is stored. Runs only on this computer.</span><button class="ghost" id="quit">Quit</button></div>
+</header>
+<div class="tabs" role="tablist">
+  <button class="tab" id="t-make" aria-selected="true">Make audio</button>
+  <button class="tab" id="t-packs" aria-selected="false">Voice packs</button>
+  <button class="tab" id="t-pron" aria-selected="false">Pronunciation</button>
+  <button class="tab" id="t-clone" aria-selected="false">Voice cloning</button>
+  <button class="tab" id="t-cover" aria-selected="false">Cover image check</button>
+  <button class="tab" id="t-check" aria-selected="false">Check an audio file</button>
+</div>
+
+<section id="p-make">
+ <div class="card">
+  <div class="drop" id="drop" tabindex="0"><b>Drop one or more files here</b> or click to choose &nbsp;(.txt .docx .pdf .epub .html .odt .md, or scans / images with OCR)<div id="fname" class="mute"></div></div>
+  <input type="file" id="file" class="hidden" multiple accept=".txt,.md,.docx,.pdf,.epub,.html,.htm,.odt,.png,.jpg,.jpeg,.tif,.tiff,.bmp">
+  <label for="text">...or type / paste text (any language)</label>
+  <div class="actions" style="margin-bottom:6px">
+    <select id="insEmotion" style="width:auto"><option value="">Insert emotion for next sentence...</option></select>
+    <button class="small" data-ins='<break time="500ms"/>'>Pause</button>
+    <button class="small" data-wrap="emphasis">Emphasis</button>
+    <button class="small" data-wrap="slow">Slow</button>
+    <button class="small" data-wrap="fast">Fast</button>
+    <button class="small" data-wrap="high">Higher</button>
+    <button class="small" data-wrap="low">Lower</button>
+    <button class="small" data-wrap="spell">Spell out</button>
+    <button class="small" data-wrap="say">Say as...</button>
+    <button class="small" data-wrap="ipa">Phonetic (IPA)</button>
+  </div>
+  <textarea id="text" placeholder="Type some text or paste your written content here"></textarea>
+  <div class="mute">Tip: <code>[sad]</code> before a sentence sets its emotion. Buttons above add SSML tags (start the text with &lt;speak&gt; and end with &lt;/speak&gt; to use them).</div>
+  <div class="mute" id="count">0 characters</div>
+  <div id="hint" class="hint hidden"></div>
+ </div>
+
+ <div class="card">
+  <h3>1. Choose a voice</h3>
+  <div class="row">
+   <div><label for="lang">Voice language</label><select id="lang"></select></div>
+   <div><label>Gender</label><div class="seg" id="gender"><button class="small on" data-g="all">All</button><button class="small" data-g="male">Male</button><button class="small" data-g="female">Female</button></div></div>
+  </div>
+  <div class="vlist" id="vlist"></div>
+  <div class="hint hidden" id="indnote"></div>
+  <div class="mute" id="engines" style="margin-top:6px"></div>
+ </div>
+
+ <div class="card">
+  <h3>1b. Several voices (scripts, podcasts, characters)</h3>
+  <label class="chk"><input type="checkbox" id="dialogue"> Script mode: lines written as <code>Name: what they say</code> get their own voice. A turn ending with <code>--</code> is interrupted by the next speaker.</label>
+  <div id="spkbox" class="hidden">
+   <div class="actions" style="margin-top:8px"><button class="small" id="detect">Detect speakers in my text</button><span class="mute" id="spkmsg"></span></div>
+   <div id="spklist"></div>
+   <div class="row"><div><label for="turn_pause">Pause between turns (s)</label><div class="sl"><input type="range" id="turn_pause" min="0.1" max="3" step="0.05" value="0.5"><output id="o-turn_pause">0.50</output></div></div></div>
+  </div>
+  <div class="row"><div><label for="quote_voice">Voice for quoted speech inside normal prose (optional)</label><select id="quote_voice"><option value="">Same as the narrator</option></select></div></div>
+ </div>
+
+ <div class="card">
+  <h3>2. Shape the voice</h3>
+  <div class="row">
+   <div><label for="style">Narration style</label><select id="style"><option value="custom">Custom (my settings)</option><option value="story">Storytelling</option><option value="teaching">Teaching</option><option value="explaining">Explaining</option></select></div>
+   <div><label for="age">Voice age</label><select id="age"><option value="adult">Adult</option><option value="young">Young</option><option value="kid">Kid</option><option value="old">Senior</option></select></div>
+   <div><label for="tone">Tone</label><select id="tone"><option value="neutral">Neutral</option><option value="warm">Warm</option><option value="formal">Formal</option><option value="expressive">Expressive</option></select></div>
+   <div><label for="emotion">Emotion (whole text)</label><select id="emotion"><option value="neutral">Neutral</option></select></div>
+  </div>
+  <div class="mute" style="margin-top:6px">Age, tone and emotion are approximated with speed, pitch, pauses and EQ (the voices have no real emotion switch).</div>
+  <div class="row">
+   <div><label for="speed">Speaking speed</label><div class="sl"><input type="range" id="speed" min="0.75" max="1.5" step="0.05" value="1"><output id="o-speed">1.00x</output></div></div>
+   <div><label for="pitch">Pitch (semitones)</label><div class="sl"><input type="range" id="pitch" min="-12" max="12" step="0.5" value="0"><output id="o-pitch">0</output></div></div>
+   <div><label for="gain_db">Volume / gain (dB)</label><div class="sl"><input type="range" id="gain_db" min="-12" max="12" step="0.5" value="0"><output id="o-gain_db">0</output></div></div>
+  </div>
+  <div class="row">
+   <div><label for="sentence_pause">Pause after a sentence (s)</label><div class="sl"><input type="range" id="sentence_pause" min="0.1" max="3" step="0.05" value="0.35"><output id="o-sentence_pause">0.35</output></div></div>
+   <div><label for="paragraph_pause">Pause after a paragraph (s)</label><div class="sl"><input type="range" id="paragraph_pause" min="0.1" max="3" step="0.05" value="0.8"><output id="o-paragraph_pause">0.80</output></div></div>
+   <div><label for="title_pause">Pause after a chapter / heading (s)</label><div class="sl"><input type="range" id="title_pause" min="0.1" max="3" step="0.05" value="1.5"><output id="o-title_pause">1.50</output></div></div>
+  </div>
+ </div>
+
+ <div class="card">
+  <h3>3. Output</h3>
+  <div class="row">
+   <div><label for="format">File type</label><select id="format"><option value="mp3">MP3 (192 kbps CBR, 44.1 kHz)</option><option value="wav">WAV (16-bit, 44.1 kHz)</option><option value="flac">FLAC (lossless)</option><option value="ogg">OGG</option><option value="lpf">LPF (audiobook package, MP3 inside)</option></select></div>
+   <div><label for="channels">Channels</label><select id="channels"><option value="mono">Mono</option><option value="stereo">Stereo</option></select></div>
+   <div><label for="translate">If text and voice language differ</label><select id="translate"><option value="auto">Translate automatically</option><option value="off">Read exactly as typed</option><option value="en">Translate from English</option></select></div>
+  </div>
+  <label class="chk"><input type="checkbox" id="audiobook"> Audiobook mode: one file per chapter, named Preview, Opening Credits, Preface, Table of Content, Chapter 1_ Name, Closing Credits (delivered as a zip)</label>
+  <div id="bookbox" class="hidden">
+   <div class="row">
+    <div><label for="book_title">Book title</label><input type="text" id="book_title"></div>
+    <div><label for="book_author">Author</label><input type="text" id="book_author"></div>
+    <div><label for="book_narrator">Narrator</label><input type="text" id="book_narrator"></div>
+    <div><label for="book_publisher">Publisher / copyright holder</label><input type="text" id="book_publisher"></div>
+    <div><label for="book_year">Year</label><input type="text" id="book_year"></div>
+    <div><label for="preview_words">Preview length (words)</label><input type="number" id="preview_words" value="150" min="20" max="2000"></div>
+   </div>
+   <div class="row">
+    <div><label for="opening_text">Opening credits text (optional, replaces the automatic one)</label><textarea id="opening_text" style="min-height:60px"></textarea></div>
+    <div><label for="closing_text">Closing credits text (optional)</label><textarea id="closing_text" style="min-height:60px"></textarea></div>
+   </div>
+   <label class="chk"><input type="checkbox" id="include_preview" checked> Include Preview file</label>
+   <label class="chk"><input type="checkbox" id="include_credits" checked> Include Opening / Closing Credits</label>
+   <label class="chk"><input type="checkbox" id="include_toc" checked> Include Table of Content file (read from the chapter names)</label>
+   <label class="chk"><input type="checkbox" id="master"> Also build one continuous master file with chapter bookmarks (books up to 2 hours)</label>
+   <div class="row"><div><label for="cover_file">Cover image to embed in the MP3 files (JPEG or PNG)</label><input type="file" id="cover_file" accept="image/jpeg,image/png"></div></div>
+  </div>
+  <details><summary>Audio mastering and effects (advanced)</summary>
+   <div class="row">
+    <div><label for="profile">Audio standard</label><select id="profile"></select></div>
+    <div><label for="compress">Audio compression</label><select id="compress"><option value="off">Off</option><option value="light">Light</option><option value="medium">Medium</option><option value="strong">Strong</option></select></div>
+    <div><label for="deess">De-esser</label><select id="deess"><option value="off">Off</option><option value="light">Light</option><option value="strong">Strong</option></select></div>
+    <div><label for="denoise">Background noise reduction</label><select id="denoise"><option value="off">Off</option><option value="light">Light</option><option value="strong">Strong</option></select></div>
+   </div>
+   <div class="row">
+    <div><label for="eq_bass">Equaliser: bass (dB)</label><div class="sl"><input type="range" id="eq_bass" min="-12" max="12" step="0.5" value="0"><output id="o-eq_bass">0</output></div></div>
+    <div><label for="eq_mid">Equaliser: mid (dB)</label><div class="sl"><input type="range" id="eq_mid" min="-12" max="12" step="0.5" value="0"><output id="o-eq_mid">0</output></div></div>
+    <div><label for="eq_treble">Equaliser: treble (dB)</label><div class="sl"><input type="range" id="eq_treble" min="-12" max="12" step="0.5" value="0"><output id="o-eq_treble">0</output></div></div>
+   </div>
+   <div class="row">
+    <div><label for="fade_in_ms">Fade in (ms)</label><input type="number" id="fade_in_ms" value="50" min="0" max="2000"></div>
+    <div><label for="fade_out_ms">Fade out (ms)</label><input type="number" id="fade_out_ms" value="400" min="0" max="5000"></div>
+   </div>
+   <div><label for="url_mode">Links and e-mail addresses</label><select id="url_mode"><option value="full">Read in full (h t t p s colon slash slash ...)</option><option value="domain">Read the website name only</option><option value="skip">Do not read them</option></select></div>
+   <label class="chk"><input type="checkbox" id="silent_symbols" checked> Do not speak brackets, braces and symbols (use them as pauses)</label>
+   <label class="chk"><input type="checkbox" id="smart_normalize" checked> Smart reading of numbers, money, dates, units, maths, chemical formulas and acronyms (English)</label>
+   <label class="chk"><input type="checkbox" id="keep_citations"> Read reference markers like [12] and footnote numbers aloud (normally removed)</label>
+   <label class="chk"><input type="checkbox" id="checkpoint"> Large project safety: save progress to disk so a crash can resume (stores audio on disk until the job finishes) <button class="small" id="delcp">Delete saved progress</button></label>
+   <div class="row"><div><label for="ocr_lang">Language for reading scans (OCR)</label><select id="ocr_lang"><option value="">Automatic (from the voice)</option><option>eng</option><option>hin</option><option>fra</option><option>deu</option><option>spa</option><option>ita</option><option>por</option><option>tam</option><option>ben</option><option>guj</option><option>pan</option><option>mar</option><option>tel</option><option>kan</option><option>mal</option><option>urd</option><option>ara</option></select></div></div>
+   <label class="chk"><input type="checkbox" id="normalize" checked> Automatic normalisation to the audio standard (turn off for manual volume only; the peak is still protected)</label>
+  </details>
+  <div style="margin-top:14px" class="actions">
+   <button class="ghost" id="prev">Preview (a few seconds)</button>
+   <button class="ghost" id="savep">Save project settings</button><button class="ghost" id="loadp">Load project settings</button><input type="file" id="pfile" class="hidden" accept=".json">
+   <button class="primary" id="go">Convert now</button><span class="mute" id="stage"></span>
+  </div>
+  <audio id="pplayer" controls class="hidden"></audio>
+  <div class="bar hidden" id="barwrap"><i id="bar"></i></div>
+  <div class="err" id="err"></div>
+ </div>
+
+ <div class="card hidden" id="queuecard"><h3>Queue</h3><div id="queue"></div></div>
+ <div class="card hidden" id="result">
+  <b>Your audio</b> <span class="mute" id="rinfo"></span>
+  <audio id="player" controls></audio>
+  <div id="filelist"></div>
+  <div class="actions" style="margin-top:8px"><button class="primary" id="dl">Download</button><button class="ghost" id="clear">Clear now</button><span class="mute" id="expiry"></span></div>
+  <div id="notes" class="hint hidden"></div>
+  <div id="reports"></div>
+ </div>
+</section>
+
+<section id="p-packs" class="hidden">
+ <div class="card">
+  <h3>Voice packs</h3>
+  <p class="mute" style="margin:0">Download only what you need. Each pack is downloaded once and then works without internet. A download contacts the model host (huggingface.co); the text you convert is never sent.</p>
+  <div class="row">
+   <div><label for="pk-lang">Show packs for this language</label><select id="pk-lang"><option value="">All languages</option></select></div>
+   <div><label for="pk-kind">Type</label><select id="pk-kind"><option value="">Voices and translation</option><option value="voice">Voices only</option><option value="translation">Translation only</option></select></div>
+  </div>
+  <div class="hint hidden" id="pk-hint"></div>
+  <div class="mute" id="pk-store" style="margin-top:8px"></div>
+  <div class="err" id="pk-err"></div>
+  <div id="pk-ok" class="hint hidden" style="color:var(--ok)"></div>
+ </div>
+ <div id="pk-list"></div>
+</section>
+
+<section id="p-pron" class="hidden"><div class="card">
+  <h3>Pronunciation dictionaries</h3>
+  <p class="mute">One rule per line: <code>written form =&gt; how to say it</code> (for example <code>Dr. =&gt; Doctor</code>, <code>ICSE =&gt; I C S E</code>, <code>i:html =&gt; H T M L</code> to ignore capitals). Keep one dictionary per book or brand and reuse it. Rules apply to every conversion.</p>
+  <div class="row"><div><label for="dname">Dictionary</label><select id="dname"></select></div>
+   <div><label for="dnew">New dictionary name</label><input type="text" id="dnew" placeholder="e.g. My Novel"></div></div>
+  <textarea id="pron" placeholder="Dr. => Doctor" style="margin-top:8px"></textarea>
+  <div class="actions" style="margin-top:8px"><button class="primary" id="psave">Save</button><button class="ghost" id="pnew">Create new</button><button class="ghost" id="pdel">Delete</button><button class="ghost" id="pexp">Export</button><button class="ghost" id="pimp">Import</button><input type="file" id="pifile" class="hidden" accept=".txt"><span class="mute" id="pmsg"></span></div>
+</div>
+<div class="card"><h3>Find difficult words in my text</h3>
+  <p class="mute">Scans the text in the Make audio tab (or the chosen file) for names, acronyms, numbers, money, dates, units, maths, chemical formulas and mixed-language words, suggests how to say them, and lets you listen before adding them to the dictionary. This is rule-based, not an AI model, so check the suggestions.</p>
+  <button class="primary" id="scan">Scan my text</button><span class="mute" id="smsg"></span>
+  <div id="scanout"></div>
+  <div class="actions" style="margin-top:8px"><button class="ghost hidden" id="addall">Add all suggestions to the dictionary box</button></div>
+</div></section>
+
+<section id="p-clone" class="hidden"><div class="card">
+  <h3>Voice cloning and brand voice</h3>
+  <p class="mute" id="clonestate"></p>
+  <p class="mute"><b>Only clone a voice you own or have the speaker's permission to use.</b> The recording is saved on this computer (the one exception to "nothing is stored") until you delete it. Outputs from the cloning model carry an inaudible watermark.</p>
+  <div class="row">
+   <div><label for="cname">Voice / brand name</label><input type="text" id="cname"></div>
+   <div><label for="clang">Language of the recording</label><select id="clang"></select></div>
+   <div><label for="cgender">Voice type</label><select id="cgender"><option>female</option><option>male</option></select></div>
+   <div><label for="cfile2">Clean recording, 10-30 seconds ideal (WAV, MP3, FLAC)</label><input type="file" id="cfile2" accept="audio/*"></div>
+  </div>
+  <label class="chk"><input type="checkbox" id="cconsent"> I own this voice or have the speaker's permission to clone it and use it for this purpose.</label>
+  <label class="chk"><input type="checkbox" id="cbrand" checked> Save the current voice settings (speed, pitch, emotion, tone, pauses) as this brand voice's defaults</label>
+  <div class="actions" style="margin-top:10px"><button class="primary" id="cgo2">Create voice</button><span class="mute" id="cmsg"></span></div>
+</div>
+<div class="card"><h3>My cloned voices</h3><div id="clonelist" class="mute">None yet.</div></div></section>
+
+<section id="p-cover" class="hidden"><div class="card">
+  <h3>Audiobook cover image check</h3>
+  <label for="cfile">Choose a JPEG or PNG cover (checked here, never saved)</label>
+  <input type="file" id="cfile" accept="image/jpeg,image/png">
+  <div style="margin-top:10px"><button class="primary" id="cgo">Check cover</button></div>
+  <div class="err" id="cerr"></div><div id="cout"></div>
+</div></section>
+
+<section id="p-check" class="hidden"><div class="card">
+  <label for="vfile">Choose any WAV, MP3, FLAC or OGG file to test it against the audio standard</label>
+  <input type="file" id="vfile" accept=".wav,.mp3,.ogg,.flac,audio/*">
+  <div class="row"><div><label for="vprofile">Audio standard</label><select id="vprofile"></select></div></div>
+  <div style="margin-top:10px"><button class="primary" id="vgo">Check file</button></div>
+  <div class="err" id="verr"></div><div id="vout"></div>
+</div></section>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let INFO=null, selVoice='', gender='all', pickedFiles=[], lastDet=null, lastLen=0, detTimer=null, queue=[], active=null, pollTimer=null, speakers={};
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const base = c => c.split('-')[0];
+async function api(path, opts){
+  const r = await fetch(path, opts);
+  if(!r.ok){ let m='Something went wrong.'; try{ m=(await r.json()).detail||m }catch(e){} throw new Error(m); }
+  return r.json();
+}
+const SLIDERS=['turn_pause','speed','pitch','gain_db','sentence_pause','paragraph_pause','title_pause','eq_bass','eq_mid','eq_treble'];
+function fmtOut(id,v){ v=Number(v); if(id==='speed') return v.toFixed(2)+'x'; if(id.endsWith('pause')) return v.toFixed(2); return (v>0?'+':'')+(Number.isInteger(v)?v:v.toFixed(1)); }
+SLIDERS.forEach(id=>{ const el=$(id), out=$('o-'+id); if(el) el.addEventListener('input',()=>{out.textContent=fmtOut(id,el.value);}); });
+
+const TABS=['make','packs','pron','clone','cover','check'];
+function tab(w){ TABS.forEach(n=>{ $('p-'+n).classList.toggle('hidden',n!==w); $('t-'+n).setAttribute('aria-selected',n===w); }); if(w==='clone') loadClones(); if(w==='packs') loadPacks(); }
+TABS.forEach(n=>$('t-'+n).onclick=()=>tab(n));
+
+async function init(){
+  INFO = await api('/api/info');
+  $('ver').textContent='v'+INFO.version;
+  const have = INFO.languages.map(l=>`<option value="${esc(l.code)}">${esc(l.name)}</option>`).join('');
+  const miss = (INFO.missing_indian||[]).map(l=>`<option value="${esc(l.code)}" disabled>${esc(l.name)} - voice not installed yet</option>`).join('');
+  $('lang').innerHTML = have + miss;
+  $('clang').innerHTML = have;
+  const prof = INFO.profiles.map(p=>`<option value="${esc(p.name)}">${esc(p.label)}</option>`).join('');
+  $('profile').innerHTML=prof; $('vprofile').innerHTML=prof;
+  const emo = INFO.emotions.map(e=>`<option value="${e}">${e[0].toUpperCase()+e.slice(1)}</option>`).join('');
+  $('emotion').innerHTML = '<option value="neutral">Neutral</option>'+emo;
+  $('insEmotion').innerHTML = '<option value="">Insert emotion for next sentence...</option>'+INFO.emotions.concat(['neutral']).map(e=>`<option value="${e}">[${e}]</option>`).join('');
+  $('engines').textContent='Voice engines: '+(INFO.engines.map(e=>e.label).join(' | ')||'none')+(Object.keys(INFO.not_available).length?'   (not installed: '+Object.keys(INFO.not_available).join(', ')+')':'');
+  const pref = ['en-IN','en-US'].find(c=>INFO.languages.find(l=>l.code===c));
+  if(pref) $('lang').value=pref;
+  const mi=(INFO.missing_indian||[]).find(l=>l.code==='en-IN');
+  if(mi){ $('indnote').textContent='Indian English: '+mi.how; $('indnote').classList.remove('hidden'); }
+  fillVoices(); fillVoiceSelects();
+  await loadDicts();
+}
+function voiceLabel(v){ return `${v.label} (${v.gender})${v.accent?' - '+v.accent:''}`; }
+function fillVoiceSelects(){
+  const opts = INFO.voices.map(v=>`<option value="${esc(v.key)}">${esc(voiceLabel(v))} [${esc(v.language)}]</option>`).join('');
+  $('quote_voice').innerHTML = '<option value="">Same as the narrator</option>'+opts;
+}
+function fillVoices(){
+  const code=$('lang').value;
+  const vs=INFO.voices.filter(v=>v.language===code && (gender==='all'||v.gender===gender));
+  if(!vs.find(v=>v.key===selVoice)) selVoice = vs[0]?vs[0].key:'';
+  $('vlist').innerHTML = vs.map(v=>`<div class="voice ${v.key===selVoice?'sel':''}" data-k="${esc(v.key)}"><span class="n">${esc(v.label)} <span class="note">${esc(v.gender)}${v.accent?' - '+esc(v.accent):''}${v.cloud?' - &#9729; cloud':''}${v.note?' - '+esc(v.note):''}${v.needs_pack?' - <b style="color:var(--warn)">needs a one-time download</b>':''}</span></span>${v.needs_pack?'<button class="small" data-get="1">Get it</button>':`<button class="small" data-p="${esc(v.key)}">Preview</button>`}</div>`).join('') || '<div class="voice"><span class="n mute">No voices for this choice.</span></div>';
+  updateHint();
+}
+$('lang').onchange=fillVoices;
+$('gender').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; gender=b.dataset.g; [...$('gender').children].forEach(x=>x.classList.toggle('on',x===b)); fillVoices(); };
+$('vlist').onclick=e=>{
+  const g=e.target.closest('button[data-get]'); if(g){ e.stopPropagation(); tab('packs'); return; }
+  const p=e.target.closest('button[data-p]'); if(p){ e.stopPropagation(); previewVoice(p.dataset.p,p); return; }
+  const v=e.target.closest('.voice'); if(!v||!v.dataset.k) return; selVoice=v.dataset.k; fillVoices();
+};
+
+// ---------- input ----------
+function setFiles(fs){ pickedFiles=[...fs]; $('fname').textContent = pickedFiles.length ? 'Selected: '+pickedFiles.map(f=>f.name).join(', ')+(pickedFiles.length>1?'  (each file becomes its own job in the queue)':'  (the text box is ignored while a file is selected)') : ''; updateHint(); }
+$('drop').onclick=()=>$('file').click();
+$('drop').onkeydown=e=>{ if(e.key==='Enter'||e.key===' ') $('file').click(); };
+$('file').onchange=e=>setFiles(e.target.files);
+['dragover','dragenter'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.add('over');}));
+['dragleave','drop'].forEach(ev=>$('drop').addEventListener(ev,e=>{e.preventDefault();$('drop').classList.remove('over');}));
+$('drop').addEventListener('drop',e=>{ if(e.dataTransfer.files.length) setFiles(e.dataTransfer.files); });
+
+function langName(code){ const l=INFO.languages.find(x=>x.code===code); return l?l.name:code; }
+function updateHint(){
+  const h=$('hint'), sel=$('lang').value, tr=INFO.translation, mode=$('translate').value;
+  const v=INFO.voices.find(x=>x.key===selVoice);
+  if(v && v.needs_pack){ h.innerHTML='This voice needs a one-time download before it can speak. <a id="getpk">Open Voice packs</a>'; h.classList.remove('hidden'); $('getpk').onclick=()=>tab('packs'); return; }
+  if(v && v.cloud){ h.textContent='This is a cloud voice: the text you convert is sent to Microsoft to be spoken. Choose a local voice to keep everything on this computer.'; h.classList.remove('hidden'); return; }
+  if(lastLen<5||pickedFiles.length){ h.classList.add('hidden'); return; }
+  if(lastDet && lastDet!==sel && INFO.languages.find(l=>l.code===lastDet)){
+    h.innerHTML=`This text looks like ${esc(langName(lastDet))}. <a id="usel">Switch the voice language to match</a>`; h.classList.remove('hidden');
+    $('usel').onclick=()=>{ $('lang').value=lastDet; fillVoices(); };
+  } else if(!lastDet && tr.non_latin.includes(base(sel)) && mode!=='off'){
+    if(tr.available && tr.supported.includes(base(sel))) h.textContent=`Your text is in English, so it will be translated into ${langName(sel)} and then spoken. (Choose "Read exactly as typed" to turn this off.)`;
+    else if(tr.available) h.textContent=`Your text is in English but ${langName(sel)} is not covered by offline translation. Choose an English voice, or paste the text already written in ${langName(sel)}.`;
+    else h.textContent=`Your text is in English but the voice speaks ${langName(sel)}. A voice can only read its own language, so translation is needed and it is not installed yet (see the setup guide), or choose an English voice.`;
+    h.classList.remove('hidden');
+  } else h.classList.add('hidden');
+}
+$('text').oninput=()=>{
+  $('count').textContent=$('text').value.length.toLocaleString()+' characters';
+  clearTimeout(detTimer);
+  detTimer=setTimeout(async()=>{
+    const t=$('text').value; lastLen=t.length; if(t.length<5){ updateHint(); return; }
+    const fd=new FormData(); fd.append('text',t.slice(0,3000));
+    try{ lastDet=(await api('/api/detect',{method:'POST',body:fd})).language; }catch(e){ lastDet=null; }
+    updateHint();
+  },500);
+};
+$('translate').addEventListener('change',updateHint);
+$('audiobook').onchange=()=>$('bookbox').classList.toggle('hidden',!$('audiobook').checked);
+$('dialogue').onchange=()=>$('spkbox').classList.toggle('hidden',!$('dialogue').checked);
+
+// ---------- helper buttons: emotion markers and SSML ----------
+function insertAtCursor(txt){ const t=$('text'); const a=t.selectionStart, b=t.selectionEnd; t.value=t.value.slice(0,a)+txt+t.value.slice(b); t.focus(); t.selectionStart=t.selectionEnd=a+txt.length; t.oninput(); }
+function wrapSel(open, close){ const t=$('text'); const a=t.selectionStart, b=t.selectionEnd; const sel=t.value.slice(a,b)||'text'; insertAtCursor(open+sel+close); }
+$('insEmotion').onchange=e=>{ if(e.target.value){ insertAtCursor(`[${e.target.value}] `); e.target.value=''; } };
+const WRAPS={emphasis:['<emphasis level="strong">','</emphasis>'], slow:['<prosody rate="slow">','</prosody>'], fast:['<prosody rate="fast">','</prosody>'],
+  high:['<prosody pitch="+2st">','</prosody>'], low:['<prosody pitch="-2st">','</prosody>'], spell:['<say-as interpret-as="characters">','</say-as>']};
+document.querySelectorAll('[data-ins]').forEach(b=>b.onclick=()=>insertAtCursor(b.dataset.ins));
+document.querySelectorAll('[data-wrap]').forEach(b=>b.onclick=()=>{
+  const k=b.dataset.wrap;
+  if(k==='say'){ const a=prompt('Say it as: (for example "World Health Organization")'); if(a) wrapSel(`<sub alias="${a.replace(/"/g,'&quot;')}">`,'</sub>'); return; }
+  if(k==='ipa'){ const p=prompt('Phonetic spelling in IPA (for example nɪˈɡuːɛn):'); if(p) wrapSel(`<phoneme alphabet="ipa" ph="${p.replace(/"/g,'&quot;')}">`,'</phoneme>'); return; }
+  wrapSel(...WRAPS[k]);
+});
+
+// ---------- speakers ----------
+function renderSpeakers(list){
+  $('spklist').innerHTML = list.length ? `<table><tr><th>Speaker</th><th>Lines</th><th>Voice</th><th>Pitch offset</th></tr>${list.map(s=>`<tr><td>${esc(s.name)}</td><td>${s.lines}</td>
+  <td><select data-sv="${esc(s.name)}">${INFO.voices.map(v=>`<option value="${esc(v.key)}" ${((speakers[s.name]||{}).voice||selVoice)===v.key?'selected':''}>${esc(voiceLabel(v))} [${esc(v.language)}]</option>`).join('')}</select></td>
+  <td><input type="number" step="0.5" min="-12" max="12" value="${(speakers[s.name]||{}).pitch||0}" data-sp="${esc(s.name)}" style="width:80px"></td></tr>`).join('')}</table>` : '';
+  $('spklist').querySelectorAll('[data-sv]').forEach(el=>{ speakers[el.dataset.sv]={...(speakers[el.dataset.sv]||{}),voice:el.value}; el.onchange=()=>{speakers[el.dataset.sv].voice=el.value;}; });
+  $('spklist').querySelectorAll('[data-sp]').forEach(el=>{ el.onchange=()=>{speakers[el.dataset.sp].pitch=Number(el.value);}; });
+}
+$('detect').onclick=async()=>{
+  $('spkmsg').textContent='';
+  const fd=new FormData(); fd.append('text',$('text').value); if(pickedFiles[0]) fd.append('file',pickedFiles[0]);
+  try{ const r=await api('/api/speakers',{method:'POST',body:fd}); $('spkmsg').textContent=r.speakers.length?`${r.speakers.length} speaker(s) found. Choose a voice for each.`:'No "Name: text" lines found.'; renderSpeakers(r.speakers); }
+  catch(e){ $('spkmsg').textContent=e.message; }
+};
+
+// ---------- form ----------
+const FIELDS=['style','age','tone','emotion','speed','pitch','gain_db','sentence_pause','paragraph_pause','title_pause','turn_pause','format','channels','translate','profile','compress','deess','denoise','eq_bass','eq_mid','eq_treble','fade_in_ms','fade_out_ms','quote_voice','ocr_lang','url_mode'];
+const BOOKF=['book_title','book_author','book_narrator','book_publisher','book_year','preview_words','opening_text','closing_text'];
+const CHECKS=['normalize','smart_normalize','silent_symbols','keep_citations','checkpoint','dialogue','master','audiobook','include_preview','include_credits','include_toc'];
+function buildForm(forPreview, file){
+  const fd=new FormData();
+  fd.append('voice',selVoice);
+  FIELDS.forEach(k=>fd.append(k,$(k).value));
+  CHECKS.forEach(k=>{ if(!(forPreview && ['audiobook','master','checkpoint'].includes(k))) fd.append(k,$(k).checked?'1':'0'); });
+  fd.append('pronunciation',$('pron').value);
+  if($('dialogue').checked) fd.append('speakers',JSON.stringify(speakers));
+  if(!forPreview){
+    BOOKF.forEach(k=>fd.append(k,$(k).value));
+    if($('cover_file').files[0]) fd.append('cover',$('cover_file').files[0]);
+  }
+  if(file) fd.append('file',file); else fd.append('text',$('text').value);
+  return fd;
+}
+
+// ---------- preview ----------
+async function playBlob(r){ const b=await r.blob(); const p=$('pplayer'); p.classList.remove('hidden'); p.src=URL.createObjectURL(b); p.play().catch(()=>{}); }
+async function previewReq(fd){
+  const r=await fetch('/api/preview',{method:'POST',body:fd});
+  if(!r.ok){ let m='Preview failed.'; try{ m=(await r.json()).detail||m }catch(e){} throw new Error(m); }
+  await playBlob(r);
+}
+async function previewVoice(key, btn){
+  $('err').textContent=''; const old=btn.textContent; btn.textContent='...'; btn.disabled=true;
+  const fd=buildForm(true,null); fd.set('voice',key); fd.set('text',''); fd.set('translate','off'); fd.set('dialogue','0');
+  try{ await previewReq(fd); }catch(e){ $('err').textContent=e.message; }
+  btn.textContent=old; btn.disabled=false;
+}
+$('prev').onclick=async()=>{
+  $('err').textContent=''; $('prev').disabled=true; $('prev').textContent='Preparing preview...';
+  try{ await previewReq(buildForm(true,pickedFiles[0]||null)); }catch(e){ $('err').textContent=e.message; }
+  $('prev').disabled=false; $('prev').textContent='Preview (a few seconds)';
+};
+
+// ---------- queue ----------
+function reportHTML(reps,names){
+  return reps.map((r,i)=>`<div style="margin-top:12px"><b>${names&&names[i]?esc(names[i])+': ':''}Audio standard check: <span class="s-${r.passed?'PASS':'FAIL'}">${r.passed?'PASS':'FAIL'}</span></b>
+  <table><tr><th>Check</th><th>Result</th><th>Needs</th><th></th></tr>${r.checks.map(c=>`<tr><td>${esc(c.name)}</td><td>${esc(c.value)}</td><td>${esc(c.requirement)}</td><td class="s-${esc(c.status)}">${esc(c.status)}</td></tr>`).join('')}</table></div>`).join('');
+}
+function renderQueue(){
+  $('queuecard').classList.toggle('hidden',!queue.length);
+  $('queue').innerHTML = queue.map((j,i)=>`<div class="file"><b>${esc(j.name)}</b> <span class="mute">${esc(j.status==='done'?'done':j.status==='failed'?'':j.stage+' '+j.progress+'%')}</span>
+   ${j.status==='failed'?`<span class="s-FAIL">${esc(j.error)}</span>`:''}
+   ${j.status==='done'?`<button class="small" data-open="${i}">Open</button> <button class="small" data-dl="${i}">Download</button>`:''}
+   <button class="small" data-rm="${i}">${j.status==='done'||j.status==='failed'?'Clear':'Cancel view'}</button></div>`).join('');
+}
+$('queue').onclick=async e=>{
+  const o=e.target.closest('[data-open]'), d=e.target.closest('[data-dl]'), r=e.target.closest('[data-rm]');
+  if(o){ active=queue[+o.dataset.open]; showResult(); }
+  if(d){ location.href=`/api/jobs/${queue[+d.dataset.dl].id}/audio?download=1`; }
+  if(r){ const j=queue[+r.dataset.rm]; if(j.id) await fetch('/api/jobs/'+j.id,{method:'DELETE'}); queue.splice(+r.dataset.rm,1); if(active===j){ active=null; $('result').classList.add('hidden'); $('player').removeAttribute('src'); } renderQueue(); }
+};
+async function addJob(name, file){
+  const entry={name, id:null, status:'queued', progress:0, stage:'Starting', error:''};
+  queue.push(entry); renderQueue();
+  try{ const {job_id}=await api('/api/jobs',{method:'POST',body:buildForm(false,file)}); entry.id=job_id; }
+  catch(e){ entry.status='failed'; entry.error=e.message; $('err').textContent=e.message; renderQueue(); }
+  schedulePoll();
+}
+async function go(){
+  $('err').textContent='';
+  if(pickedFiles.length){ for(const f of pickedFiles) await addJob(f.name, f); }
+  else await addJob('Typed text');
+}
+function schedulePoll(){ if(!pollTimer) pollTimer=setInterval(pollAll,800); }
+async function pollAll(){
+  const open=queue.filter(j=>j.id && (j.status==='queued'||j.status==='processing'));
+  if(!open.length){ clearInterval(pollTimer); pollTimer=null; renderQueue(); return; }
+  for(const j of open){
+    try{
+      const s=await api('/api/jobs/'+j.id);
+      j.status=s.status; j.progress=s.progress; j.stage=s.stage; j.error=s.error||''; if(s.status==='done'){ j.result=s; if(!active||active.status!=='done'){ active=j; showResult(); } }
+    }catch(e){ j.status='failed'; j.error=e.message; }
+  }
+  renderQueue();
+}
+let expTimer=null;
+function showResult(){
+  const s=active&&active.result; if(!s) return;
+  const multi=s.parts>1||/\.lpf$/i.test(s.filename||'');
+  $('result').classList.remove('hidden');
+  $('rinfo').textContent=`${active.name}: ${(s.seconds/60).toFixed(1)} min, ${(s.size/1048576).toFixed(1)} MB`+(multi?`, ${s.parts} audio file(s) in ${/\.lpf$/i.test(s.filename||'')?'an LPF package':'a zip'}`:'');
+  const p=$('player'), fl=$('filelist');
+  if(multi){ p.classList.add('hidden'); p.removeAttribute('src');
+    fl.innerHTML=s.files.map((f,i)=>`<div class="file"><b>${esc(f.name)}</b> <span class="mute">${(f.seconds/60).toFixed(1)} min</span> <span class="s-${f.passed?'PASS':'FAIL'}">${f.passed?'PASS':'FAIL'}</span><br><audio controls preload="none" src="/api/jobs/${active.id}/audio?index=${i}"></audio></div>`).join('')
+      + (s.extras&&s.extras.length?`<div class="mute" style="margin-top:6px">Also included: ${s.extras.map(esc).join(', ')}</div>`:'');
+  } else { fl.innerHTML=''; p.classList.remove('hidden'); p.src=`/api/jobs/${active.id}/audio?t=${Date.now()}`; }
+  const nb=$('notes'); if(s.notes&&s.notes.length){ nb.textContent=s.notes.join(' '); nb.classList.remove('hidden'); } else nb.classList.add('hidden');
+  $('reports').innerHTML=reportHTML(s.reports,multi?s.files.map(f=>f.name):null);
+  let left=s.expires_in; clearInterval(expTimer);
+  expTimer=setInterval(()=>{ left--; $('expiry').textContent=left>0?`Auto-deleted in ${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`:'Expired - generate again'; if(left<=0) clearInterval(expTimer); },1000);
+}
+$('go').onclick=go;
+$('dl').onclick=()=>{ if(active) location.href=`/api/jobs/${active.id}/audio?download=1`; };
+$('clear').onclick=async()=>{ if(!active) return; await fetch('/api/jobs/'+active.id,{method:'DELETE'}); queue=queue.filter(j=>j!==active); active=null; $('player').removeAttribute('src'); $('filelist').innerHTML=''; $('result').classList.add('hidden'); clearInterval(expTimer); renderQueue(); };
+$('delcp').onclick=async e=>{ e.preventDefault(); const r=await api('/api/checkpoints',{method:'DELETE'}); alert(`Deleted ${r.deleted} saved progress file(s).`); };
+
+// ---------- project settings (a file you keep; nothing is stored by the app) ----------
+$('savep').onclick=()=>{
+  const d={vocalis_project:1, voice:selVoice, lang:$('lang').value, speakers, dictionary:$('dname').value};
+  [...FIELDS,...BOOKF].forEach(k=>d[k]=$(k).value); CHECKS.forEach(k=>d[k]=$(k).checked);
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'})); a.download='vocalis-project.json'; a.click();
+};
+$('loadp').onclick=()=>$('pfile').click();
+$('pfile').onchange=async e=>{
+  const f=e.target.files[0]; if(!f) return;
+  try{
+    const d=JSON.parse(await f.text()); if(!d.vocalis_project) throw new Error('Not a Vocalis project file.');
+    if(d.lang){ $('lang').value=d.lang; } selVoice=d.voice||selVoice; fillVoices();
+    [...FIELDS,...BOOKF].forEach(k=>{ if(d[k]!==undefined && $(k)) { $(k).value=d[k]; $(k).dispatchEvent(new Event('input')); } });
+    CHECKS.forEach(k=>{ if(d[k]!==undefined) $(k).checked=!!d[k]; });
+    $('audiobook').onchange(); $('dialogue').onchange();
+    speakers=d.speakers||{}; if($('dialogue').checked) renderSpeakers(Object.keys(speakers).map(n=>({name:n,lines:'-'})));
+    if(d.dictionary){ $('dname').value=d.dictionary; await loadDict(); }
+  }catch(err){ $('err').textContent=err.message; }
+};
+
+// ---------- pronunciation tab ----------
+async function loadDicts(){
+  const names=(await api('/api/dictionaries')).names; const cur=$('dname').value||'default';
+  $('dname').innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join(''); $('dname').value=names.includes(cur)?cur:names[0]; await loadDict();
+}
+async function loadDict(){ $('pron').value=(await api('/api/pronunciation?name='+encodeURIComponent($('dname').value))).text; }
+$('dname').onchange=loadDict;
+$('psave').onclick=async()=>{ const fd=new FormData(); fd.append('text',$('pron').value); fd.append('name',$('dname').value);
+  try{ const r=await api('/api/pronunciation',{method:'PUT',body:fd}); $('pmsg').textContent=`${r.rules} rule(s) ${r.saved?'saved':'applied (saving is turned off)'} in "${r.name}".`; }catch(e){ $('pmsg').textContent=e.message; } };
+$('pnew').onclick=async()=>{ const n=$('dnew').value.trim(); if(!n) return; const fd=new FormData(); fd.append('text',''); fd.append('name',n); await api('/api/pronunciation',{method:'PUT',body:fd}); $('dnew').value=''; await loadDicts(); $('dname').value=n; await loadDict(); };
+$('pdel').onclick=async()=>{ if(!confirm('Delete dictionary "'+$('dname').value+'"?')) return; await api('/api/pronunciation?name='+encodeURIComponent($('dname').value),{method:'DELETE'}); await loadDicts(); };
+$('pexp').onclick=()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([$('pron').value],{type:'text/plain'})); a.download=($('dname').value||'dictionary')+'.txt'; a.click(); };
+$('pimp').onclick=()=>$('pifile').click();
+$('pifile').onchange=async e=>{ const f=e.target.files[0]; if(f){ $('pron').value=($('pron').value?$('pron').value+'\n':'')+await f.text(); } };
+$('scan').onclick=async()=>{
+  $('smsg').textContent='Scanning...'; $('scanout').innerHTML='';
+  const fd=new FormData(); fd.append('voice',selVoice); fd.append('text',$('text').value); if(pickedFiles[0]) fd.append('file',pickedFiles[0]); fd.append('ocr_lang',$('ocr_lang').value);
+  try{
+    const r=await api('/api/scan',{method:'POST',body:fd}); window._scan=r.items;
+    $('smsg').textContent=r.items.length?`${r.items.length} term(s) found.`:'Nothing unusual found.';
+    $('scanout').innerHTML = r.items.length ? `<table><tr><th>Term</th><th>Type</th><th>Times</th><th>How it should sound</th><th></th></tr>${r.items.map((it,i)=>`<tr><td>${esc(it.term.length>50?it.term.slice(0,50)+'...':it.term)}</td><td>${esc(it.kind)}</td><td>${it.count}</td>
+      <td><input type="text" data-sg="${i}" value="${esc(it.suggestion)}" placeholder="type how it should sound"></td><td><button class="small" data-sprev="${i}">Listen</button> <button class="small" data-sadd="${i}">Add</button></td></tr>`).join('')}</table>` : '';
+    $('addall').classList.toggle('hidden',!r.items.some(it=>it.suggestion));
+  }catch(e){ $('smsg').textContent=e.message; }
+};
+$('scanout').onclick=async e=>{
+  const pv=e.target.closest('[data-sprev]'), ad=e.target.closest('[data-sadd]');
+  if(pv){ const i=+pv.dataset.sprev; const txt=$('scanout').querySelector(`[data-sg="${i}"]`).value.trim()||window._scan[i].term;
+    const fd=buildForm(true,null); fd.set('text',txt); fd.set('translate','off'); fd.set('smart_normalize','0'); fd.set('dialogue','0'); fd.set('pronunciation','');
+    pv.textContent='...'; try{ await previewReq(fd); }catch(err){ $('smsg').textContent=err.message; } pv.textContent='Listen'; }
+  if(ad){ const i=+ad.dataset.sadd; const s=$('scanout').querySelector(`[data-sg="${i}"]`).value.trim(); if(s){ $('pron').value+=(($('pron').value&&!$('pron').value.endsWith('\n'))?'\n':'')+`${window._scan[i].term} => ${s}`; ad.textContent='Added'; } }
+};
+$('addall').onclick=()=>{ const lines=window._scan.map((it,i)=>{ const v=$('scanout').querySelector(`[data-sg="${i}"]`).value.trim(); return v&&it.kind!=='maths'&&it.term.length<40?`${it.term} => ${v}`:''; }).filter(Boolean); $('pron').value+=(($('pron').value&&!$('pron').value.endsWith('\n'))?'\n':'')+lines.join('\n'); $('smsg').textContent=`${lines.length} rule(s) added to the box. Press Save.`; };
+
+// ---------- cloning ----------
+async function loadClones(){
+  INFO=await api('/api/info');
+  $('clonestate').textContent = INFO.cloning_available ? 'Cloning engine (Chatterbox) is installed.' : 'The cloning engine (Chatterbox) is not installed, so cloning is unavailable. See the setup guide, section Voice cloning (needs a GPU for practical speed).';
+  const cl=INFO.voices.filter(v=>v.meta&&v.meta.clone);
+  $('clonelist').innerHTML = cl.length ? cl.map(v=>`<div class="file"><b>${esc(v.label)}</b> <span class="mute">${esc(v.language)}</span> <button class="small" data-use="${esc(v.key)}">Use</button> <button class="small" data-del="${esc(v.key.split('clone_')[1])}">Delete</button></div>`).join('') : 'None yet.';
+}
+$('clonelist').onclick=async e=>{
+  const u=e.target.closest('[data-use]'), d=e.target.closest('[data-del]');
+  if(u){ const v=INFO.voices.find(x=>x.key===u.dataset.use); $('lang').value=v.language; selVoice=v.key; const b=(v.meta||{}).brand||{}; Object.keys(b).forEach(k=>{ if($(k)){ $(k).value=b[k]; $(k).dispatchEvent(new Event('input')); } }); fillVoices(); tab('make'); }
+  if(d && confirm('Delete this cloned voice and its recording?')){ await api('/api/voices/'+d.dataset.del,{method:'DELETE'}); await loadClones(); }
+};
+$('cgo2').onclick=async()=>{
+  $('cmsg').textContent=''; const f=$('cfile2').files[0]; if(!f){ $('cmsg').textContent='Choose a recording first.'; return; }
+  const fd=new FormData(); fd.append('file',f); fd.append('name',$('cname').value); fd.append('language',$('clang').value); fd.append('gender',$('cgender').value);
+  fd.append('consent',$('cconsent').checked?'1':'');
+  if($('cbrand').checked){ const b={}; ['style','age','tone','emotion','speed','pitch','sentence_pause','paragraph_pause','title_pause'].forEach(k=>b[k]=$(k).value); fd.append('brand',JSON.stringify(b)); }
+  try{ const r=await api('/api/voices/clone',{method:'POST',body:fd}); $('cmsg').textContent=`Created "${r.name}".`; await loadClones(); }catch(e){ $('cmsg').textContent=e.message; }
+};
+
+// ---------- voice packs ----------
+let PACKS=null, packTimer=null, packWas=null;
+const fmtBytes=b=>b>=1e9?(b/1e9).toFixed(1)+' GB':Math.max(1,Math.round(b/1e6))+' MB';
+async function loadPacks(){
+  clearTimeout(packTimer);
+  try{ PACKS=await api('/api/packs'); }catch(e){ $('pk-err').textContent=e.message; return; }
+  const sel=$('pk-lang');
+  if(!sel.dataset.filled){ sel.innerHTML='<option value="">All languages</option>'+PACKS.languages.map(l=>`<option value="${esc(l.code)}">${esc(l.name)}</option>`).join(''); sel.dataset.filled='1'; }
+  renderPacks();
+  if(PACKS.busy){ packWas=PACKS.busy; packTimer=setTimeout(loadPacks,1000); }
+  else if(packWas){
+    const done=PACKS.packs.find(p=>p.id===packWas); packWas=null;
+    try{ INFO=await api('/api/info'); fillVoices(); fillVoiceSelects(); }catch(e){}
+    if(done && done.state==='installed'){ $('pk-ok').textContent='"'+done.title+'" is ready.'+(done.engine?' Choose its voices on the Make audio tab.':''); $('pk-ok').classList.remove('hidden'); }
+  }
+}
+function packCard(p){
+  const L=p.languages; const names=L.length>8?L.slice(0,8).map(l=>l.name).join(', ')+' and '+(L.length-8)+' more':L.map(l=>l.name).join(', ');
+  const busyOther=PACKS.busy && PACKS.busy!==p.id;
+  let badge='<span class="pk-badge">Not downloaded</span>', act='', prog='', msg='';
+  if(p.state==='installed'){
+    badge='<span class="pk-badge ok">Downloaded</span>';
+    if(p.engine && INFO && INFO.voices.some(v=>v.engine===p.engine)) act+=`<button class="primary" data-use="${esc(p.engine)}">Use these voices</button>`;
+    if(p.removable) act+=`<button class="small" data-rm="${esc(p.id)}">Remove${p.used_mb?' (frees '+fmtBytes(p.used_mb*1e6)+')':''}</button>`;
+  } else if(p.state==='downloading'){
+    const g=p.progress||{}; const pct=g.total?Math.min(100,Math.round(100*g.done/g.total)):0;
+    badge='<span class="pk-badge warn">Downloading'+(g.total&&!g.indeterminate?' '+pct+'%':'')+'</span>';
+    prog=`<div class="bar"><i class="${g.indeterminate||!g.total?'ind':''}" style="width:${pct}%"></i></div><div class="mute">${g.total&&!g.indeterminate?fmtBytes(g.done)+' of '+fmtBytes(g.total)+' - ':''}${esc(p.message||'')}</div>`;
+    act=`<button class="ghost" data-cancel="${esc(p.id)}">Cancel</button>`;
+  } else if(p.state==='unavailable'){
+    badge='<span class="pk-badge bad">Not in this app</span>';
+    msg=`<div class="mute" style="margin-top:6px">${esc(p.message)}</div>`+(p.hint?`<details><summary>For the developer</summary><code>${esc(p.hint)}</code></details>`:'');
+  } else {
+    if(p.state==='error'){ badge='<span class="pk-badge bad">Stopped</span>'; msg=`<div class="err">${esc(p.message)}</div>`; }
+    else if(p.message) msg=`<div class="mute" style="margin-top:6px">${esc(p.message)}</div>`;
+    act=`<button class="primary" data-dl="${esc(p.id)}" ${busyOther?'disabled title="Another download is running"':''}>${p.state==='error'||p.message?'Download again':'Download'} (${esc(p.size_label)})</button>`;
+    if(busyOther) act+='<span class="mute">Another download is running.</span>';
+  }
+  return `<div class="card"><div class="pk-top"><div><div class="pk-title">${esc(p.title)}</div><div class="mute">${esc(p.summary)}</div></div>${badge}</div>
+   <div class="pk-meta"><b>Languages:</b> ${esc(names)}<br><b>Size:</b> ${esc(p.size_label)}${p.note?'<br>'+esc(p.note):''}</div>${prog}${msg}<div class="pk-act">${act}</div></div>`;
+}
+function renderPacks(){
+  const lang=$('pk-lang').value, kind=$('pk-kind').value;
+  const list=PACKS.packs.filter(p=>(!lang||p.languages.some(l=>l.code===lang)) && (!kind||p.kind===kind));
+  $('pk-store').textContent=`Saved in: ${PACKS.cache_dir}   |   Free disk space: ${PACKS.free_gb} GB`;
+  const h=$('pk-hint');
+  if(lang){
+    const nm=(PACKS.languages.find(l=>l.code===lang)||{}).name||lang;
+    h.textContent=list.length?`${nm} is covered by the packs below. A voice model speaks many languages at once, so you cannot download just one language of it; translation packs are one per language.`:`There is no downloadable pack for ${nm} in this list.`;
+    h.classList.remove('hidden');
+  } else h.classList.add('hidden');
+  $('pk-list').innerHTML=list.map(packCard).join('')||'<div class="card mute">No packs match this choice.</div>';
+}
+$('pk-lang').onchange=$('pk-kind').onchange=()=>{ if(PACKS) renderPacks(); };
+$('pk-list').onclick=async e=>{
+  const d=e.target.closest('[data-dl]'), c=e.target.closest('[data-cancel]'), r=e.target.closest('[data-rm]'), u=e.target.closest('[data-use]');
+  $('pk-err').textContent=''; $('pk-ok').classList.add('hidden');
+  try{
+    if(d){ d.disabled=true; await api('/api/packs/'+d.dataset.dl+'/download',{method:'POST'}); await loadPacks(); }
+    if(c){ await api('/api/packs/'+c.dataset.cancel+'/cancel',{method:'POST'}); await loadPacks(); }
+    if(r){ const p=PACKS.packs.find(x=>x.id===r.dataset.rm); if(confirm(`Remove "${p.title}"? You can download it again later.`)){ await api('/api/packs/'+r.dataset.rm,{method:'DELETE'}); INFO=await api('/api/info'); fillVoices(); fillVoiceSelects(); await loadPacks(); } }
+    if(u){ const v=INFO.voices.find(x=>x.engine===u.dataset.use); if(v){ $('lang').value=v.language; selVoice=v.key; fillVoices(); tab('make'); } }
+  }catch(err){ $('pk-err').textContent=err.message; await loadPacks(); }
+};
+
+// ---------- cover / verify / quit ----------
+$('cgo').onclick=async()=>{ $('cerr').textContent=''; $('cout').innerHTML=''; const f=$('cfile').files[0]; if(!f){ $('cerr').textContent='Choose an image first.'; return; }
+  const fd=new FormData(); fd.append('file',f); try{ $('cout').innerHTML=reportHTML([await api('/api/cover',{method:'POST',body:fd})]).replace('Audio standard check','Cover check'); }catch(e){ $('cerr').textContent=e.message; } };
+$('vgo').onclick=async()=>{ $('verr').textContent=''; $('vout').innerHTML=''; const f=$('vfile').files[0]; if(!f){ $('verr').textContent='Choose an audio file first.'; return; }
+  const fd=new FormData(); fd.append('file',f); fd.append('profile',$('vprofile').value); $('vgo').disabled=true;
+  try{ $('vout').innerHTML=reportHTML([await api('/api/verify',{method:'POST',body:fd})]); }catch(e){ $('verr').textContent=e.message; } $('vgo').disabled=false; };
+$('quit').onclick=async()=>{ if(confirm('Stop Vocalis and delete any audio held in memory?')){ try{await fetch('/api/quit',{method:'POST'});}catch(e){} document.body.innerHTML='<div class="wrap"><h1>Vocalis has stopped.</h1><p class="mute">You can close this tab.</p></div>'; } };
+init().catch(e=>{ $('err').textContent='Could not load: '+e.message; });
+</script>
+</body>
+</html>
